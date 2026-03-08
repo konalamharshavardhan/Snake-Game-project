@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+h1{
+    margin-bottom:5px;
+}
+
+.score{
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+canvas{
+    background:black;
+    border:4px solid yellow;
+}
+
+.game-over{
+    position:absolute;
+    text-align:center;
+    background:rgba(0,0,0,0.9);
+    padding:30px;
+    border-radius:10px;
+    display:none;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:yellow;
+    font-size:18px;
+    cursor:pointer;
+}
